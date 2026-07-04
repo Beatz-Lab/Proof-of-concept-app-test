@@ -2034,6 +2034,166 @@
       object-fit: cover !important;
     }
 
+  
+    /* v85: Lucy copy updates, save-return button, consistent send-off wording */
+    .hero-copy strong {
+      color: var(--ink);
+      font-weight: 900;
+    }
+
+    .hero-promise {
+      margin-top: 24px;
+      display: inline-flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 16px 18px;
+      border-radius: 22px;
+      background: rgba(255,255,255,.64);
+      border: 1px solid rgba(255,255,255,.7);
+      color: var(--muted);
+      box-shadow: 0 10px 26px rgba(31,47,54,.08);
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-promise strong {
+      color: var(--teal-dark);
+      font-size: 1.18rem;
+      font-weight: 900;
+    }
+
+    .nav-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: flex-end;
+      margin-left: auto;
+    }
+
+    .save-later-btn {
+      background: rgba(255,255,255,.72);
+      border: 1px solid var(--line);
+    }
+
+    @media (max-width: 760px) {
+      .nav-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .nav-actions {
+        margin-left: 0;
+        width: 100%;
+      }
+
+      .nav-row > .btn,
+      .nav-actions .btn {
+        width: 100%;
+      }
+    }
+
+  
+    /* v86: force selected tone backgrounds and patterns to win */
+    body.tone-classic,
+    body[data-tone="classic"] {
+      background:
+        radial-gradient(circle at 12% 10%, rgba(210,238,255,.58), transparent 30%),
+        radial-gradient(circle at 88% 8%, rgba(235,247,255,.50), transparent 28%),
+        linear-gradient(135deg, #dff4ff 0%, #bfe6f8 54%, #edfaff 100%) !important;
+    }
+
+    body.tone-warm,
+    body[data-tone="warm"] {
+      background:
+        radial-gradient(circle at 10% 12%, rgba(255,224,236,.62), transparent 30%),
+        radial-gradient(circle at 90% 10%, rgba(255,197,218,.52), transparent 28%),
+        linear-gradient(135deg, #fff1f7 0%, #ffd6e8 54%, #ffeaf3 100%) !important;
+    }
+
+    body.tone-myway,
+    body[data-tone="myway"] {
+      background:
+        radial-gradient(circle at 12% 10%, rgba(255,232,151,.60), transparent 30%),
+        radial-gradient(circle at 88% 8%, rgba(255,170,98,.46), transparent 28%),
+        linear-gradient(135deg, #fff4b8 0%, #ffc36e 54%, #ff9f5f 100%) !important;
+    }
+
+    body.tone-partystyle,
+    body[data-tone="partystyle"] {
+      background:
+        radial-gradient(circle at 12% 10%, rgba(255,137,96,.46), transparent 28%),
+        radial-gradient(circle at 88% 8%, rgba(184,92,255,.42), transparent 30%),
+        radial-gradient(circle at 50% 92%, rgba(255,120,190,.34), transparent 30%),
+        linear-gradient(135deg, #ff6f63 0%, #d75ee8 54%, #794bff 100%) !important;
+    }
+
+    body.tone-classic::before,
+    body[data-tone="classic"]::before {
+      background-image:
+        radial-gradient(circle at 25px 25px, rgba(65,135,180,.26) 0 2px, transparent 3px),
+        linear-gradient(135deg, transparent 0 44%, rgba(65,135,180,.24) 45% 46%, transparent 47% 100%) !important;
+      background-size: 150px 150px, 190px 190px !important;
+      opacity: .48 !important;
+      mix-blend-mode: multiply !important;
+    }
+
+    body.tone-warm::before,
+    body[data-tone="warm"]::before {
+      background-image:
+        radial-gradient(circle at 36px 36px, rgba(219,92,140,.24) 0 12px, transparent 13px),
+        radial-gradient(circle at 116px 92px, rgba(219,92,140,.18) 0 18px, transparent 19px) !important;
+      background-size: 170px 170px !important;
+      opacity: .50 !important;
+      mix-blend-mode: multiply !important;
+    }
+
+    body.tone-myway::before,
+    body[data-tone="myway"]::before {
+      background-image:
+        radial-gradient(circle at 28px 28px, rgba(188,105,32,.26) 0 3px, transparent 4px),
+        radial-gradient(circle at 95px 70px, rgba(188,105,32,.22) 0 2px, transparent 3px),
+        linear-gradient(45deg, transparent 0 47%, rgba(188,105,32,.18) 48% 49%, transparent 50% 100%) !important;
+      background-size: 145px 145px, 190px 190px, 210px 210px !important;
+      opacity: .50 !important;
+      mix-blend-mode: multiply !important;
+    }
+
+    body.tone-partystyle::before,
+    body[data-tone="partystyle"]::before {
+      background-image:
+        radial-gradient(circle at 18px 24px, rgba(255,255,255,.72) 0 4px, transparent 5px),
+        radial-gradient(circle at 88px 36px, rgba(255,255,255,.55) 0 3px, transparent 4px),
+        radial-gradient(circle at 44px 102px, rgba(255,255,255,.48) 0 3px, transparent 4px),
+        linear-gradient(32deg, transparent 0 44%, rgba(255,255,255,.42) 45% 49%, transparent 50% 100%),
+        linear-gradient(118deg, transparent 0 45%, rgba(255,255,255,.38) 46% 50%, transparent 51% 100%),
+        linear-gradient(78deg, transparent 0 46%, rgba(255,255,255,.28) 47% 49%, transparent 50% 100%) !important;
+      background-size: 92px 92px, 128px 128px, 146px 146px, 110px 110px, 140px 140px, 170px 170px !important;
+      opacity: .52 !important;
+      mix-blend-mode: soft-light !important;
+    }
+
+    @media (max-width: 760px) {
+      body.tone-classic,
+      body[data-tone="classic"] {
+        background: linear-gradient(135deg, #dff4ff 0%, #bfe6f8 60%, #edfaff 100%) !important;
+      }
+
+      body.tone-warm,
+      body[data-tone="warm"] {
+        background: linear-gradient(135deg, #fff1f7 0%, #ffd6e8 60%, #ffeaf3 100%) !important;
+      }
+
+      body.tone-myway,
+      body[data-tone="myway"] {
+        background: linear-gradient(135deg, #fff4b8 0%, #ffc36e 60%, #ff9f5f 100%) !important;
+      }
+
+      body.tone-partystyle,
+      body[data-tone="partystyle"] {
+        background: linear-gradient(135deg, #ff6f63 0%, #d75ee8 54%, #794bff 100%) !important;
+      }
+    }
+
   </style>
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -2060,12 +2220,18 @@
 
     <main>
       <section class="hero" id="hero">
-        <span class="eyebrow hero-eyebrow">The kindest thing you can leave your loved ones:<br><strong>memories, not decisions.</strong></span>
-        <h1>Your life. Your stories. Your send-off. Your Final Party.</h1>
+        <span class="eyebrow hero-eyebrow">A simple place for your wishes</span>
+        <h1>Let’s be honest… nobody enjoys thinking about death.</h1>
         <p class="hero-copy">
-          Put together the celebration you would actually want — your music, your people, your rules.
-          Let your loved ones know how you would like to say your final goodbye.
+          That’s exactly why we created <strong>My Final Party</strong> — a simple way to record your wishes, your music, your stories, your photos and the little details that make your send-off uniquely yours.
         </p>
+        <p class="hero-copy">
+          Helping the people who matter most spend less time making difficult decisions and more time remembering you.
+        </p>
+        <div class="hero-promise">
+          <span>The kindest thing you can leave your loved ones:</span>
+          <strong>Memories, not decisions.</strong>
+        </div>
         <div class="hero-actions">
           <button class="btn btn-primary" id="startBtn">Start my plan</button>
           <button class="btn btn-secondary" id="continueBtn">Continue saved plan</button>
@@ -2081,7 +2247,7 @@
         <span class="eyebrow">Choose your tone</span>
         <h2>How would you like us to guide you?</h2>
         <p class="tone-picker-copy">
-          Every version asks the same questions. Only the wording and atmosphere change.
+          Every option asks the same questions. Only the wording and tone change.
           Pick the one that feels most comfortable — you can change it later without losing any answers.
         </p>
 
@@ -2145,7 +2311,7 @@
               </div>
 
               <div class="field">
-                <label for="occasionName">What should the occasion be called?</label>
+                <label for="occasionName">What should the send-off be called?</label>
                 <select id="occasionName" name="occasionName">
                   <option value="">Choose one</option>
                   <option value="celebration">Celebration of life</option>
@@ -2304,7 +2470,7 @@
               <div class="sound-section-head">
                 <div>
                   <h3>Entrance</h3>
-                  <p>What would you like people to hear as the occasion begins?</p>
+                  <p>What would you like people to hear as the send-off begins?</p>
                 </div>
               </div>
               <div class="sound-items" id="entranceItems"></div>
@@ -2430,7 +2596,10 @@
 
           <div class="nav-row">
             <button type="button" class="btn btn-secondary" id="backBtn">Back</button>
-            <button type="button" class="btn btn-primary" id="nextBtn">Next</button>
+            <div class="nav-actions">
+              <button type="button" class="btn btn-secondary save-later-btn" id="saveLaterBtn">Save &amp; return later</button>
+              <button type="button" class="btn btn-primary" id="nextBtn">Next</button>
+            </div>
           </div>
           <div class="micro-copy" id="microCopy">Take your time. There are no wrong answers, and it’s okay not to complete every box.</div>
         </form>
@@ -2521,6 +2690,7 @@
     const progressCount = document.getElementById("progressCount");
     const nextBtn = document.getElementById("nextBtn");
     const backBtn = document.getElementById("backBtn");
+    const saveLaterBtn = document.getElementById("saveLaterBtn");
     const saveState = document.getElementById("saveState");
     const toast = document.getElementById("toast");
     const homeBtn = document.getElementById("homeBtn");
@@ -2551,7 +2721,7 @@
         ],
         steps: [
           ["Personal details", "Begin with {nameField} and a few simple questions to create the send-off that feels right."],
-          ["Personal preferences", "Add details relating to clothing, colours, photographs, memories, food and those involved in {possessive} occasion."],
+          ["Personal preferences", "Add details relating to clothing, colours, photographs, memories, food and those involved in {possessive} send-off."],
           ["How will it sound?", "Music can say what people sometimes cannot."],
           ["Additional wishes", "Select any wishes that are important to {name} and add further details if required."],
           ["Final message", "Leave a personal message from {name} for the people who may read this plan in the future."]
@@ -2563,7 +2733,7 @@
           bannedSong: "Artist, song or type of music",
           photoNotes: "Describe the photographs or videos {name} would like included or avoided.",
           customRules: "Add any further instructions or preferences.",
-          finalMessage: "Write a personal message for family, friends or those arranging the occasion."
+          finalMessage: "Write a personal message for family, friends or those arranging the send-off."
         }
       },
       warm: {
@@ -2673,12 +2843,13 @@
     }
 
     function applyTone(tone) {
+      currentTone = toneContent[tone] ? tone : "warm";
+
       document.body.classList.remove("tone-classic", "tone-warm", "tone-myway", "tone-partystyle");
-      if (tone && tone !== "home") {
-        document.body.classList.add(`tone-${tone}`);
+      if (currentTone && currentTone !== "home") {
+        document.body.classList.add(`tone-${currentTone}`);
       }
 
-      currentTone = toneContent[tone] ? tone : "warm";
       document.body.dataset.tone = currentTone;
 
       const config = toneContent[currentTone];
@@ -3467,9 +3638,9 @@
         : "<p><em>No preset rules selected.</em></p>";
 
       const cards = [
-        makeCard("The occasion", `
+        makeCard("The send-off", `
           <p><strong>Name:</strong> ${valueOrFallback(data.name)}</p>
-          <p><strong>Occasion name:</strong> ${escapeHtml(title)}</p>
+          <p><strong>Send-off name:</strong> ${escapeHtml(title)}</p>
         `),
         makeCard("Location, look and feel", `
           <p><strong>Laid to rest:</strong> ${valueOrFallback(data.laidToRest)}</p>
@@ -3594,6 +3765,12 @@
         updateStep();
         window.scrollTo({ top: wizard.offsetTop - 10, behavior: "smooth" });
       }
+    });
+
+    saveLaterBtn.addEventListener("click", () => {
+      saveData(true);
+      showHome();
+      showToast("Saved — you can return later");
     });
 
     document.getElementById("laidToRest").addEventListener("change", () => {
